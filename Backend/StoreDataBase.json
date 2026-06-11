@@ -1,0 +1,82 @@
+{ 
+  "Band-Aid": {
+    "sku": "MED001",
+    "name": "Band Aid",
+    "price": 25
+  },
+  "Comb": {
+    "sku": "HYG001",
+    "name": "Hair Comb",
+    "price": 20
+  },
+  "Cup_Noodles": {
+    "sku": "FOO001",
+    "name": "Cup Noodles",
+    "price": 35
+  },
+  "Double_mint": {
+    "sku": "CON001",
+    "name": "Double Mint Chewing Gum",
+    "price": 15
+  },
+  "Dove": {
+    "sku": "HYG002",
+    "name": "Dove Soap",
+    "price": 55
+  },
+  "Hersheys": {
+    "sku": "CON002",
+    "name": "Hershey's Chocolate",
+    "price": 45
+  },
+  "KitKat": {
+    "sku": "CON003",
+    "name": "KitKat",
+    "price": 40
+  },
+  "Lays": {
+    "sku": "CON004",
+    "name": "Lays Chips",
+    "price": 30
+  },
+  "Mentos": {
+    "sku": "CON005",
+    "name": "Mentos",
+    "price": 20
+  },
+  "Monster": {
+    "sku": "BEV001",
+    "name": "Monster Energy Drink",
+    "price": 120
+  },
+  "Pop-Corn": {
+    "sku": "FOO002",
+    "name": "Popcorn",
+    "price": 50
+  },
+  "Pringles-Pizza": {
+    "sku": "CON006",
+    "name": "Pringles Pizza Flavor",
+    "price": 60
+  },
+  "Pringles-SourCream": {
+    "sku": "CON007",
+    "name": "Pringles Sour Cream Flavor",
+    "price": 60
+  },
+  "Snickers": {
+    "sku": "CON008",
+    "name": "Snickers",
+    "price": 40
+  },
+  "Tide": {
+    "sku": "HOM001",
+    "name": "Tide Detergent",
+    "price": 150
+  },
+  "Tissues": {
+    "sku": "HOM002",
+    "name": "Facial Tissues",
+    "price": 35
+  }
+}

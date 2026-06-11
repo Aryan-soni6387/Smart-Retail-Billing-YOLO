@@ -1,0 +1,17 @@
+[
+    {
+        "product": "Snickers",
+        "qty": 2,
+        "price": 40
+    },
+    {
+        "product": "Tide Detergent",
+        "qty": 1,
+        "price": 150
+    },
+    {
+        "product": "Double Mint Chewing Gum",
+        "qty": 1,
+        "price": 15
+    }
+]
